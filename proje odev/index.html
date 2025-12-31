@@ -1,0 +1,61 @@
+<html>
+<head>
+<title>Odev proje| Rasem Jarrad</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+<header>
+    <div class="dropdown">
+        <button class="btn"><i class="fa fa-bars"></i></button>
+        <div class="content">
+            <a href="contact.html">Iletişim</a>
+            <a href="about.html">Hakkımda</a>
+        </div>
+       
+            <input type="text" placeholder="ara..." class="search-bar">
+     
+    </div>
+</header>
+<section id="identity">
+    <h1>Merhaba, Ben Rasem</h1>
+    <p>Öğrenci ID: 24120205100 | Web Proje ödev</p>
+</section>
+
+<main>
+    <div class="parts">
+        <h3>Bu Proje Hakkında</h3>
+        <p>Bu web sitesi, HTML5, CSS3 ve JavaScript kullanarak web geliştirme konusundaki yeteneğimi göstermektedir.</p>
+    </div>
+
+    <div class="parts">
+        <h3>Becerilerim</h3>
+        <ul>
+            <li>HTML & CSS</li>
+            <li>JavaScript Logic</li>
+        </ul>
+    </div>
+
+    <div class="parts">
+        <h3>İletişim Bilgileri</h3>
+        <p> İstanbul, Türkiye'de yaşıyorum.</p>
+        <p><a href="contact.html">iletişim</a></p>
+    </div>
+</main>
+
+<footer>
+    <p>&copy; 2025 Rasem M. R. Jarrad.</p>
+</footer>
+</body>
+<script>
+    var hour = new Date().getHours();
+    var title = document.querySelector("#identity h1");
+
+    if (hour < 12) {
+        title.innerText = "Günaydın, Ben Rasem";
+    } else if (hour < 18) {
+        title.innerText = "İyi Günler, Ben Rasem";
+    } else {
+        title.innerText = "İyi Geceler, Ben Rasem";
+    }</script>
+</html>

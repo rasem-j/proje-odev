@@ -1,0 +1,57 @@
+<html>
+<head>
+<title>hakkımda| Rasem Jarrad</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+</head>
+<body>
+    <header>
+       
+        <div class="dropdown">
+        <a href="index.html" class="btn"><i class="fa fa-home"></i></a>
+            <div class="content">
+                <a href="contact.html">Iletişim</a>
+                <a href="about.html">Hakkımda</a>
+            </div>
+    
+           
+        </div>
+        
+    </header>
+    <section id="identity">
+        <h3>Bu Proje Hakkında</h3>
+        <p>Kişisel web siteme hoş geldiniz. Bu proje, son ödev olarak geliştirilmiştir.<strong>Web Teknolojileri</strong> kurs.</p>
+        <br>
+        <p>Amacım, standart web standartlarını kullanarak duyarlı ve kullanıcı dostu bir arayüz oluşturmaktı.</p>
+        <br>
+        <p><strong>Mevcut Durum:</strong> Öğrenci</p></section>
+        
+        <div id="more-details" style="display: none; margin-top: 10px;">
+            <p><strong>Gelecek Hedefim:</strong> Daha büyük ve daha karmaşık projeler yaratmak istiyorum.</p>
+        </div>
+        
+        <button onclick="toggleDetails()" id="toggle-btn" class="btn" style="margin-top: 10px; font-size: 14px;">Daha Fazla
+            Oku</button>
+
+
+
+
+<footer>
+    <p>&copy; 2025 Rasem M. R. Jarrad.</p>
+</footer>
+</body>
+<script>
+    function toggleDetails() {
+        var details = document.getElementById("more-details");
+        var btn = document.getElementById("toggle-btn");
+
+        if (details.style.display === "none") {
+            details.style.display = "block"; 
+            btn.innerText = "Daha Az Göster"; 
+        } else {
+            details.style.display = "none"; 
+            btn.innerText = "Daha Fazla Oku"; 
+        }}
+    </script>
+</html>

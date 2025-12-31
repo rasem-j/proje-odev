@@ -1,0 +1,56 @@
+<html>
+
+<head>
+    <title>Iletişim | Rasem Jarrad</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+
+<body>
+
+    <header>
+    <div class="dropdown">
+        <a href="index.html" class="btn"><i class="fa fa-home"></i></a>
+        <div class="content">
+            <a href="contact.html">Iletişim</a>
+            <a href="about.html">Hakkımda</a>
+        </div>
+    </header>
+
+    <main id="fas">
+
+        <div class="box2">
+            <h1 style="color: #0056b3;">İletişime Geçin</h1>
+            <p>Bu proje ile ilgili her türlü sorunuz için benimle iletişime geçebilirsiniz.</p>
+            <br>
+            <div id="iletisim">
+                <span><i class="fa fa-map-marker"></i> Istanbul, Turkey</span>
+                <span><i class="fa fa-envelope"></i> rasem.jarrad@student.edu</span>
+            </div>
+        </div>
+
+        <div class="box3">
+            <form class="forma" onsubmit="event.preventDefault(); alert('Mesaj Gönderildi!');">
+
+                <label>Name:</label>
+                <input type="text" placeholder="Adı" required>
+
+                <label>Email:</label>
+                <input type="email" placeholder="E-Posta" required>
+
+                <label>Message:</label>
+                <textarea placeholder="Mesajınızı buraya yazın..." required></textarea>
+
+                <button type="submit" class="btn">Mesaj Gönder</button>
+            </form>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Rasem M. R. Jarrad. </p>
+    </footer>
+
+</body>
+
+</html>
